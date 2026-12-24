@@ -1,16 +1,15 @@
-# eco_patrol
+# EcoPatrol
 
-A new Flutter project.
+Aplikasi mobile lintas platform berbasis **Flutter** untuk pelaporan dan pemantauan lingkungan (termasuk alur autentikasi, manajemen sesi, penyimpanan lokal SQLite, dan fitur tambah laporan).
 
-## Getting Started
+## Tech Stack
+- Flutter & Dart
+- State Management: Riverpod
+- Local Storage: SQLite (`sqflite`) & `SharedPreferences`
+- Device Plugins: `image_picker`, `geolocator`
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Menjalankan Secara Lokal
+```bash
+flutter pub get
+flutter run
+```
